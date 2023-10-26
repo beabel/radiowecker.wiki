@@ -4,3 +4,5 @@
 
 [Inkscape Free Vector Editor zum Tasten erstellen](https://inkscape.org/de/releases/)
 
+[Farb Werte (benötigt werden die RGB585)](https://barth-dev.de/online/rgb565-color-picker/)
+
