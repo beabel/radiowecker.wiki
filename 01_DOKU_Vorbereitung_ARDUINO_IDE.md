@@ -32,6 +32,8 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 |3.0.0|:white_check_mark: 1288101|
 |3.0.5|:x: 1312869|
 
+Das Maximum sind 1310720 Bytes
+
 4. Warte, bis die Installation abgeschlossen ist.
 
 Nach der Installation sollte **ESP32** unter `Werkzeuge` > `Board` auswählbar sein.
